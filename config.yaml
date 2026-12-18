@@ -69,3 +69,41 @@ keywords:
     "VLA and VLN":
         filters: ["Vision Language Action", "Vision Language Navigation",
                   "Vision and Language Navigation", "VLN"]
+
+    # Radar sensing, pedestrian behavior and occlusion-aware driving
+    "NLOS Radar":
+        filters: ["NLOS radar", "non-line-of-sight radar", "around-the-corner radar",
+                  "around-corner radar", "NLOS pedestrian", "non-line-of-sight pedestrian",
+                  "seeing around street corners", "darting-out pedestrians"]
+    "Occlusion-Aware Tracking":
+        filters: ["occlusion-aware tracking", "occlusion-aware multi-object tracking",
+                  "occlusion-aware pedestrian tracking", "tracking through occlusions",
+                  "tracking under occlusion", "occluded pedestrian tracking",
+                  "occlusion handling in multi-object tracking"]
+    "Pedestrian Motion Prediction":
+        filters: ["pedestrian motion prediction", "pedestrian trajectory prediction",
+                  "pedestrian path prediction", "pedestrian crossing intention",
+                  "pedestrian intent prediction", "pedestrian stop and go",
+                  "pedestrian behavior forecasting", "pedestrian crossing prediction"]
+    "Radar Multipath":
+        filters: ["radar multipath", "multipath radar", "multipath reflections in radar",
+                  "radar ghost targets", "radar ghost objects", "radar ghost points",
+                  "multipath-assisted radar", "multipath exploitation radar"]
+    "Target Existence Probability":
+        filters: ["target existence probability", "probability of target existence",
+                  "track existence probability", "probability of track existence",
+                  "Bernoulli filter", "integrated probabilistic data association",
+                  "visibility-aware tracking"]
+    "Occlusion-Aware Risk Assessment":
+        filters: ["occlusion-aware risk assessment", "occlusion-aware risk",
+                  "occlusion-aware planning", "occluded pedestrians", "hidden pedestrians",
+                  "pedestrian emergence", "occluded intersections",
+                  "occlusion reasoning for autonomous driving", "pedestrian collision risk"]
+    "Micro-Doppler":
+        filters: ["micro-Doppler", "micro Doppler signatures", "micro-Doppler spectrogram",
+                  "human micro-Doppler", "pedestrian micro-Doppler", "radar gait recognition"]
+    "Radar Human Activity Recognition":
+        filters: ["radar human activity recognition", "radar-based human activity recognition",
+                  "human activity recognition using radar", "mmWave activity recognition",
+                  "radar-based activity recognition", "radar human motion recognition",
+                  "human activity recognition with mmWave radar"]
