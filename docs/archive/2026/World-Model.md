@@ -1,8 +1,18 @@
 ## World Model (2026)
-> 126 papers, [archive 2026](./README.md)
+> 136 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring**|Umair Nawaz et.al.|[2612.29444](http://arxiv.org/abs/2612.29444)|<span class="null">—</span>|
+|**2026-12-17**|**MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning**|Yiwei Lyu et.al.|[2612.29441](http://arxiv.org/abs/2612.29441)|<span class="null">—</span>|
+|**2026-12-17**|**DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies**|Shuhong Zheng et.al.|[2612.29367](http://arxiv.org/abs/2612.29367)|<span class="null">—</span>|
+|**2026-12-17**|**MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models**|Chuye Hong et.al.|[2612.29267](http://arxiv.org/abs/2612.29267)|<span class="null">—</span>|
+|**2026-12-17**|**Imitative Autonomous Play for Robotic World Model Data Collection**|Albert J. Zhai et.al.|[2612.29261](http://arxiv.org/abs/2612.29261)|<span class="null">—</span>|
+|**2026-12-17**|**WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence**|Juanxi Tian et.al.|[2612.29238](http://arxiv.org/abs/2612.29238)|**[link](https://github.com/OpenEnvision/WorldAtlas)**|
+|**2026-12-17**|**DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network**|Jai Bardhan et.al.|[2612.29191](http://arxiv.org/abs/2612.29191)|<span class="null">—</span>|
+|**2026-12-17**|**EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis**|Yifan Zhou et.al.|[2612.29131](http://arxiv.org/abs/2612.29131)|<span class="null">—</span>|
+|**2026-12-17**|**URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes**|Haozhe Jia et.al.|[2612.29055](http://arxiv.org/abs/2612.29055)|<span class="null">—</span>|
+|**2026-12-17**|**Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction**|Shilong Zou et.al.|[2612.28983](http://arxiv.org/abs/2612.28983)|**[link](https://github.com/Open-X-Humanoid/Pelican-Sim2.0)**|
 |**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140](http://arxiv.org/abs/2612.25140)|<span class="null">—</span>|
 |**2026-12-15**|**BADAS-3-Edge: A Driving World Model That Runs on the Dashcam**|Roni Goldshmidt et.al.|[2612.25011](http://arxiv.org/abs/2612.25011)|<span class="null">—</span>|
 |**2026-12-15**|**CSVR: Code as a World Simulator, Video Models as Real-Time Renderers**|Junhao Chen et.al.|[2612.25010](http://arxiv.org/abs/2612.25010)|<span class="null">—</span>|

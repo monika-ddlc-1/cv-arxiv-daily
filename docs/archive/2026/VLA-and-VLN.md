@@ -1,8 +1,18 @@
 ## VLA and VLN (2026)
-> 116 papers, [archive 2026](./README.md)
+> 126 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351](http://arxiv.org/abs/2612.29351)|<span class="null">—</span>|
+|**2026-12-17**|**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**|Yuanhao Guo et.al.|[2612.29037](http://arxiv.org/abs/2612.29037)|**[link](https://github.com/iPPLab/DirectAct)**|
+|**2026-12-17**|**ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation**|Linqi Han et.al.|[2612.28978](http://arxiv.org/abs/2612.28978)|**[link](https://github.com/Linqi-Han/ForceLab)**|
+|**2026-12-17**|**FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation**|Tengteng Zhu et.al.|[2612.28974](http://arxiv.org/abs/2612.28974)|<span class="null">—</span>|
+|**2026-12-17**|**Native-RUA: Learning to Use Robots Beyond Action Policies**|Zidong Wang et.al.|[2612.28879](http://arxiv.org/abs/2612.28879)|<span class="null">—</span>|
+|**2026-12-17**|**RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments**|Mengyang Li et.al.|[2612.28726](http://arxiv.org/abs/2612.28726)|<span class="null">—</span>|
+|**2026-12-17**|**SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation**|Nilay Kushawaha et.al.|[2612.28667](http://arxiv.org/abs/2612.28667)|<span class="null">—</span>|
+|**2026-12-17**|**Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals**|Shuai Shao et.al.|[2612.28606](http://arxiv.org/abs/2612.28606)|<span class="null">—</span>|
+|**2026-12-17**|**One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses**|Jonathan Brokman et.al.|[2612.28459](http://arxiv.org/abs/2612.28459)|<span class="null">—</span>|
+|**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Wenhui Huang et.al.|[2612.28344](http://arxiv.org/abs/2612.28344)|<span class="null">—</span>|
 |**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999](http://arxiv.org/abs/2612.24999)|<span class="null">—</span>|
 |**2026-12-15**|**Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors**|Wenrui Xie et.al.|[2612.24864](http://arxiv.org/abs/2612.24864)|<span class="null">—</span>|
 |**2026-12-15**|**Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention**|Guiyi Wu et.al.|[2612.24820](http://arxiv.org/abs/2612.24820)|<span class="null">—</span>|
