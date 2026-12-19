@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.18</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.19</p>
 
 <nav class="toc">
 <a href="#slam">SLAM</a>
