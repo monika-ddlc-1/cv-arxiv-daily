@@ -1,8 +1,18 @@
 ## World Model (2026)
-> 136 papers, [archive 2026](./README.md)
+> 146 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**ForceWorld: A Force World Simulator with Visual and Force Feedback**|Yefei Chen et.al.|[2612.30334](http://arxiv.org/abs/2612.30334)|<span class="null">—</span>|
+|**2026-12-18**|**STANCE: Contact-Routed World Models for Differentiable Humanoid Control**|Xiaolei Chu et.al.|[2612.30257](http://arxiv.org/abs/2612.30257)|<span class="null">—</span>|
+|**2026-12-18**|**A Minimal Action-Conditioned Energy-Based Predictive Model Learns a Filtering-Sufficient Latent State from a Single Scalar Observation**|Selçuk Yazar et.al.|[2612.30235](http://arxiv.org/abs/2612.30235)|<span class="null">—</span>|
+|**2026-12-18**|**LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning**|Jiageng Liu et.al.|[2612.30223](http://arxiv.org/abs/2612.30223)|<span class="null">—</span>|
+|**2026-12-18**|**Dexterous In-Hand Reorientation via Proprioceptive World Action Model**|Zitong Feng et.al.|[2612.30207](http://arxiv.org/abs/2612.30207)|<span class="null">—</span>|
+|**2026-12-18**|**CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence**|Peng Yin et.al.|[2612.30179](http://arxiv.org/abs/2612.30179)|<span class="null">—</span>|
+|**2026-12-18**|**Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction**|Junyi Ma et.al.|[2612.30000](http://arxiv.org/abs/2612.30000)|<span class="null">—</span>|
+|**2026-12-18**|**Masked Video-Action Prediction**|Zihan Jin et.al.|[2612.29977](http://arxiv.org/abs/2612.29977)|<span class="null">—</span>|
+|**2026-12-18**|**CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting**|Jingliang He et.al.|[2612.29959](http://arxiv.org/abs/2612.29959)|<span class="null">—</span>|
+|**2026-12-18**|**Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models**|Di Wu et.al.|[2612.29861](http://arxiv.org/abs/2612.29861)|<span class="null">—</span>|
 |**2026-12-17**|**Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring**|Umair Nawaz et.al.|[2612.29444](http://arxiv.org/abs/2612.29444)|<span class="null">—</span>|
 |**2026-12-17**|**MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning**|Yiwei Lyu et.al.|[2612.29441](http://arxiv.org/abs/2612.29441)|<span class="null">—</span>|
 |**2026-12-17**|**DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies**|Shuhong Zheng et.al.|[2612.29367](http://arxiv.org/abs/2612.29367)|<span class="null">—</span>|

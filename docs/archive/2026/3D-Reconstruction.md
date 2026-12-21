@@ -1,8 +1,9 @@
 ## 3D Reconstruction (2026)
-> 110 papers, [archive 2026](./README.md)
+> 111 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both**|Hung-Jen Chen et.al.|[2612.29751](http://arxiv.org/abs/2612.29751)|<span class="null">—</span>|
 |**2026-12-17**|**Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences**|Jinshen Zhang et.al.|[2612.28724](http://arxiv.org/abs/2612.28724)|<span class="null">—</span>|
 |**2026-12-17**|**GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models**|Ying Chai et.al.|[2612.28387](http://arxiv.org/abs/2612.28387)|<span class="null">—</span>|
 |**2026-12-16**|**Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control**|Qihang Chen et.al.|[2612.26909](http://arxiv.org/abs/2612.26909)|<span class="null">—</span>|
