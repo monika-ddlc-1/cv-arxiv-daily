@@ -1,8 +1,10 @@
 ## 3D Reconstruction (2026)
-> 111 papers, [archive 2026](./README.md)
+> 113 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-19**|**Relay3R: Rethinking Frame Participation in Feed-Forward 3D Reconstruction**|Lanbo Xu et.al.|[2612.32227](http://arxiv.org/abs/2612.32227)|<span class="null">—</span>|
+|**2026-12-18**|**WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention**|Pengfei Wang et.al.|[2612.30758](http://arxiv.org/abs/2612.30758)|<span class="null">—</span>|
 |**2026-12-17**|**Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both**|Hung-Jen Chen et.al.|[2612.29751](http://arxiv.org/abs/2612.29751)|<span class="null">—</span>|
 |**2026-12-17**|**Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences**|Jinshen Zhang et.al.|[2612.28724](http://arxiv.org/abs/2612.28724)|<span class="null">—</span>|
 |**2026-12-17**|**GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models**|Ying Chai et.al.|[2612.28387](http://arxiv.org/abs/2612.28387)|<span class="null">—</span>|

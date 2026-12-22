@@ -1,8 +1,11 @@
 ## SLAM (2026)
-> 278 papers, [archive 2026](./README.md)
+> 281 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-19**|**Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References**|Jiahe Cui et.al.|[2612.32457](http://arxiv.org/abs/2612.32457)|<span class="null">—</span>|
+|**2026-12-19**|**Inspect-IL: Memory-Augmented Imitation Learning for Autonomous Infrastructure Inspection**|Sunwoong Choi et.al.|[2612.32036](http://arxiv.org/abs/2612.32036)|<span class="null">—</span>|
+|**2026-12-18**|**MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM**|Luca Crupi et.al.|[2612.30703](http://arxiv.org/abs/2612.30703)|<span class="null">—</span>|
 |**2026-12-17**|**Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation**|Shri Harish Manoharan et.al.|[2612.29779](http://arxiv.org/abs/2612.29779)|<span class="null">—</span>|
 |**2026-12-17**|**MoM: Metric World Mapping on Maps**|Hengyi Wang et.al.|[2612.28885](http://arxiv.org/abs/2612.28885)|<span class="null">—</span>|
 |**2026-12-16**|**SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar**|Jan Steckel et.al.|[2612.26667](http://arxiv.org/abs/2612.26667)|**[link](https://github.com/Cosys-Lab/SpokeSLAM)**|

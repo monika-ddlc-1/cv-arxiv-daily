@@ -1,8 +1,18 @@
 ## Gaussian Splatting (2026)
-> 128 papers, [archive 2026](./README.md)
+> 138 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-20**|**MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera**|Qing Cheng et.al.|[2612.33696](http://arxiv.org/abs/2612.33696)|<span class="null">—</span>|
+|**2026-12-20**|**OmniCone: Beyond Dense Depth with Compact Panoramic Geometry for Lightweight Omnidirectional Autonomous Flight**|Jianping Li et.al.|[2612.33360](http://arxiv.org/abs/2612.33360)|**[link](https://github.com/kafeiyin00/OmniCone)**|
+|**2026-12-20**|**VDGS: Improving Fidelity in Fast 3D Gaussian Splatting Training via Virtual Densification**|Xiaobin Deng et.al.|[2612.33250](http://arxiv.org/abs/2612.33250)|<span class="null">—</span>|
+|**2026-12-20**|**Splat in Place: Point-Pinned Gaussians for 3D Point Cloud Segmentation**|RenJie Shen et.al.|[2612.32879](http://arxiv.org/abs/2612.32879)|<span class="null">—</span>|
+|**2026-12-20**|**On-Demand Feed-Forward 4D Gaussian Splatting**|Ruxiao Duan et.al.|[2612.32778](http://arxiv.org/abs/2612.32778)|<span class="null">—</span>|
+|**2026-12-20**|**Beyond the Captured Views: Angular Coverage and Regularization in Per-Texel Spherical Harmonic Textures**|Danyal Sarfraz et.al.|[2612.32675](http://arxiv.org/abs/2612.32675)|<span class="null">—</span>|
+|**2026-12-19**|**HyperSense-GS: Sensor Aware Spectral-Angular Gaussian Splatting for Hyperspectral Novel View Synthesis**|Christopher Thirgood et.al.|[2612.32626](http://arxiv.org/abs/2612.32626)|<span class="null">—</span>|
+|**2026-12-19**|**Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression**|Simo Zhu et.al.|[2612.32499](http://arxiv.org/abs/2612.32499)|<span class="null">—</span>|
+|**2026-12-19**|**GeoTexGS: Geometry-Anchored Textured Gaussian Splatting for Cinematic Medical Visualization**|Difu Tan et.al.|[2612.32084](http://arxiv.org/abs/2612.32084)|<span class="null">—</span>|
+|**2026-12-19**|**GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On**|Xiangyu Mu et.al.|[2612.31930](http://arxiv.org/abs/2612.31930)|**[link](https://github.com/MML-Group/GaussianTryOn)**|
 |**2026-12-18**|**Higher Order Gaussian Splatting**|Finn M. Sherry et.al.|[2612.30342](http://arxiv.org/abs/2612.30342)|<span class="null">—</span>|
 |**2026-12-18**|**VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting**|Zhang Chen et.al.|[2612.30187](http://arxiv.org/abs/2612.30187)|<span class="null">—</span>|
 |**2026-12-18**|**Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering**|Guoxi Huang et.al.|[2612.30011](http://arxiv.org/abs/2612.30011)|**[link](https://github.com/BinCVER/Flash4DGS)**|

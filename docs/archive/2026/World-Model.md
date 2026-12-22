@@ -1,8 +1,17 @@
 ## World Model (2026)
-> 146 papers, [archive 2026](./README.md)
+> 155 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-20**|**ALWM: Accessible Latent World Modeling for Video Event Prediction**|Daiqing Wu et.al.|[2612.32982](http://arxiv.org/abs/2612.32982)|**[link](https://github.com/wdqqdw/ALWM)**|
+|**2026-12-20**|**Mind the Space: Benchmarking Spatial State Evolution in Video World Models**|Xinyun Liu et.al.|[2612.32905](http://arxiv.org/abs/2612.32905)|<span class="null">—</span>|
+|**2026-12-20**|**Code2Anything: Agent Harness and World Model Co-Evolution**|Ziyang Xu et.al.|[2612.32888](http://arxiv.org/abs/2612.32888)|**[link](https://github.com/AIGeeksGroup/Code2Anything)**|
+|**2026-12-20**|**ChangeJEPA: Learning and Planning in the Space of Changes**|Liang Yao et.al.|[2612.32781](http://arxiv.org/abs/2612.32781)|**[link](https://github.com/1e12Leon/ChangeJEPA)**|
+|**2026-12-20**|**How World Models Misjudge Actions: A Case Study of LeWM**|Yingjie Lei et.al.|[2612.32755](http://arxiv.org/abs/2612.32755)|<span class="null">—</span>|
+|**2026-12-20**|**Minimally Intrusive Distribution Regularization for End-to-End Latent World Models**|Zhongliang Yu et.al.|[2612.32733](http://arxiv.org/abs/2612.32733)|<span class="null">—</span>|
+|**2026-12-19**|**SlotWorld: A Fast Object-Centric World Model for Robot Learning**|Liangguang Zhou et.al.|[2612.32619](http://arxiv.org/abs/2612.32619)|<span class="null">—</span>|
+|**2026-12-19**|**Caladan: Multimodal 3D World Generation**|Amogh Joshi et.al.|[2612.32502](http://arxiv.org/abs/2612.32502)|<span class="null">—</span>|
+|**2026-12-19**|**Tactile World Models for Robotic Grasping and Manipulation**|Mohsen Kaboli et.al.|[2612.32297](http://arxiv.org/abs/2612.32297)|<span class="null">—</span>|
 |**2026-12-18**|**ForceWorld: A Force World Simulator with Visual and Force Feedback**|Yefei Chen et.al.|[2612.30334](http://arxiv.org/abs/2612.30334)|<span class="null">—</span>|
 |**2026-12-18**|**STANCE: Contact-Routed World Models for Differentiable Humanoid Control**|Xiaolei Chu et.al.|[2612.30257](http://arxiv.org/abs/2612.30257)|<span class="null">—</span>|
 |**2026-12-18**|**A Minimal Action-Conditioned Energy-Based Predictive Model Learns a Filtering-Sufficient Latent State from a Single Scalar Observation**|Selçuk Yazar et.al.|[2612.30235](http://arxiv.org/abs/2612.30235)|<span class="null">—</span>|

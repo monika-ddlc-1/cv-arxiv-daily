@@ -1,20 +1,20 @@
 ## Archive 2026
-> 1597 papers
+> 1634 papers
 
 |Keyword|Papers|
 |---|---|
-|[SLAM](./SLAM.md)|278|
-|[SFM](./SFM.md)|169|
+|[SLAM](./SLAM.md)|281|
+|[SFM](./SFM.md)|170|
 |[Visual Localization](./Visual-Localization.md)|264|
 |[Keypoint Detection](./Keypoint-Detection.md)|48|
 |[Image Matching](./Image-Matching.md)|88|
-|[NeRF](./NeRF.md)|171|
-|[Gaussian Splatting](./Gaussian-Splatting.md)|128|
-|[3D Reconstruction](./3D-Reconstruction.md)|111|
-|[World Model](./World-Model.md)|146|
-|[VLA and VLN](./VLA-and-VLN.md)|136|
+|[NeRF](./NeRF.md)|172|
+|[Gaussian Splatting](./Gaussian-Splatting.md)|138|
+|[3D Reconstruction](./3D-Reconstruction.md)|113|
+|[World Model](./World-Model.md)|155|
+|[VLA and VLN](./VLA-and-VLN.md)|146|
 |[NLOS Radar](./NLOS-Radar.md)|4|
-|[Occlusion-Aware Tracking](./Occlusion-Aware-Tracking.md)|7|
+|[Occlusion-Aware Tracking](./Occlusion-Aware-Tracking.md)|8|
 |[Pedestrian Motion Prediction](./Pedestrian-Motion-Prediction.md)|10|
 |[Radar Multipath](./Radar-Multipath.md)|2|
 |[Target Existence Probability](./Target-Existence-Probability.md)|10|
