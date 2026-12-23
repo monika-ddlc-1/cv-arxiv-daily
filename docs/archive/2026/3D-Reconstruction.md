@@ -1,8 +1,17 @@
 ## 3D Reconstruction (2026)
-> 113 papers, [archive 2026](./README.md)
+> 122 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction**|Kai Guan et.al.|[2612.37177](http://arxiv.org/abs/2612.37177)|<span class="null">—</span>|
+|**2026-12-22**|**VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction**|Heyue Qian et.al.|[2612.36944](http://arxiv.org/abs/2612.36944)|<span class="null">—</span>|
+|**2026-12-22**|**DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space**|Yiyuan Liang et.al.|[2612.36641](http://arxiv.org/abs/2612.36641)|<span class="null">—</span>|
+|**2026-12-22**|**Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos**|Ziyu Chen et.al.|[2612.36404](http://arxiv.org/abs/2612.36404)|<span class="null">—</span>|
+|**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513](http://arxiv.org/abs/2612.35513)|<span class="null">—</span>|
+|**2026-12-21**|**The deepest stage of masked-autoencoder 3D U-Nets is dead or bypassed: implications for medical image foundation models**|Ricky Walsh et.al.|[2612.34598](http://arxiv.org/abs/2612.34598)|<span class="null">—</span>|
+|**2026-12-21**|**HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM**|Xuanwei An et.al.|[2612.34292](http://arxiv.org/abs/2612.34292)|<span class="null">—</span>|
+|**2026-12-21**|**Canonicalization-Free 3D Shape Completion with Generative Priors**|Zhaiyu Chen et.al.|[2612.34247](http://arxiv.org/abs/2612.34247)|<span class="null">—</span>|
+|**2026-12-21**|**GeoPrune: Task-Aware Training-Free Structured Head Pruning for Visual Geometry Transformers**|Yipu Zhang et.al.|[2612.33895](http://arxiv.org/abs/2612.33895)|<span class="null">—</span>|
 |**2026-12-19**|**Relay3R: Rethinking Frame Participation in Feed-Forward 3D Reconstruction**|Lanbo Xu et.al.|[2612.32227](http://arxiv.org/abs/2612.32227)|<span class="null">—</span>|
 |**2026-12-18**|**WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention**|Pengfei Wang et.al.|[2612.30758](http://arxiv.org/abs/2612.30758)|<span class="null">—</span>|
 |**2026-12-17**|**Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both**|Hung-Jen Chen et.al.|[2612.29751](http://arxiv.org/abs/2612.29751)|<span class="null">—</span>|

@@ -1,8 +1,18 @@
 ## VLA and VLN (2026)
-> 146 papers, [archive 2026](./README.md)
+> 156 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning**|Yuxuan Xiao et.al.|[2612.37085](http://arxiv.org/abs/2612.37085)|<span class="null">—</span>|
+|**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Kangye Ji et.al.|[2612.37079](http://arxiv.org/abs/2612.37079)|<span class="null">—</span>|
+|**2026-12-22**|**Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation**|Shamoun Gergi et.al.|[2612.36909](http://arxiv.org/abs/2612.36909)|<span class="null">—</span>|
+|**2026-12-22**|**CHIRP: Action-Stream Watermarking for Vision-Language-Action Policy Provenance**|Yudong Gao et.al.|[2612.36473](http://arxiv.org/abs/2612.36473)|<span class="null">—</span>|
+|**2026-12-22**|**Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models**|Mateo Andrés Valcárcel Ríos et.al.|[2612.36454](http://arxiv.org/abs/2612.36454)|<span class="null">—</span>|
+|**2026-12-22**|**PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations**|Anda He et.al.|[2612.36440](http://arxiv.org/abs/2612.36440)|<span class="null">—</span>|
+|**2026-12-22**|**Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs**| TRI Raiden Team et.al.|[2612.36361](http://arxiv.org/abs/2612.36361)|<span class="null">—</span>|
+|**2026-12-22**|**PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models**|Aleksandar Krnjaic et.al.|[2612.36206](http://arxiv.org/abs/2612.36206)|<span class="null">—</span>|
+|**2026-12-22**|**SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN**|Xiaoyu Zhai et.al.|[2612.36200](http://arxiv.org/abs/2612.36200)|<span class="null">—</span>|
+|**2026-12-22**|**MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs**|Daesol Cho et.al.|[2612.36166](http://arxiv.org/abs/2612.36166)|<span class="null">—</span>|
 |**2026-12-20**|**No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies**|Zirui Li et.al.|[2612.33472](http://arxiv.org/abs/2612.33472)|<span class="null">—</span>|
 |**2026-12-20**|**WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models**|Weiqi Li et.al.|[2612.33332](http://arxiv.org/abs/2612.33332)|<span class="null">—</span>|
 |**2026-12-20**|**An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation**|Sanghwan Jang et.al.|[2612.33305](http://arxiv.org/abs/2612.33305)|<span class="null">—</span>|
