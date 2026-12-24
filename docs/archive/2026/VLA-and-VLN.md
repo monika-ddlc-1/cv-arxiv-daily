@@ -1,8 +1,18 @@
 ## VLA and VLN (2026)
-> 156 papers, [archive 2026](./README.md)
+> 166 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking**|Qiulin Ding et.al.|[2612.39048](http://arxiv.org/abs/2612.39048)|<span class="null">—</span>|
+|**2026-12-23**|**Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation**|Rafael Miguel Andrade Costa et.al.|[2612.38688](http://arxiv.org/abs/2612.38688)|<span class="null">—</span>|
+|**2026-12-23**|**Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning**|Wuhao Wang et.al.|[2612.38580](http://arxiv.org/abs/2612.38580)|<span class="null">—</span>|
+|**2026-12-23**|**ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving**|Rongjing Wang et.al.|[2612.38559](http://arxiv.org/abs/2612.38559)|**[link](https://github.com/AFARI-Research/ReTranDrive)**|
+|**2026-12-23**|**NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency**|Youngjin Hong et.al.|[2612.38437](http://arxiv.org/abs/2612.38437)|**[link](https://github.com/Hongyoungjin/nudge)**|
+|**2026-12-23**|**Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation**|Zhiqi Xia et.al.|[2612.38396](http://arxiv.org/abs/2612.38396)|<span class="null">—</span>|
+|**2026-12-23**|**ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation**|Seungtae Hong et.al.|[2612.38133](http://arxiv.org/abs/2612.38133)|<span class="null">—</span>|
+|**2026-12-23**|**Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN**|Hoseong Kim et.al.|[2612.38127](http://arxiv.org/abs/2612.38127)|<span class="null">—</span>|
+|**2026-12-22**|**NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation**|Jing Zuo et.al.|[2612.37792](http://arxiv.org/abs/2612.37792)|<span class="null">—</span>|
+|**2026-12-22**|**Ordered Action Transport for Generative Robot Policies**|Guanting Ye et.al.|[2612.37738](http://arxiv.org/abs/2612.37738)|<span class="null">—</span>|
 |**2026-12-22**|**ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning**|Yuxuan Xiao et.al.|[2612.37085](http://arxiv.org/abs/2612.37085)|<span class="null">—</span>|
 |**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Kangye Ji et.al.|[2612.37079](http://arxiv.org/abs/2612.37079)|<span class="null">—</span>|
 |**2026-12-22**|**Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation**|Shamoun Gergi et.al.|[2612.36909](http://arxiv.org/abs/2612.36909)|<span class="null">—</span>|

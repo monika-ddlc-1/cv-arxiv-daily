@@ -1,8 +1,18 @@
 ## Gaussian Splatting (2026)
-> 148 papers, [archive 2026](./README.md)
+> 158 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving**|Rui Yang et.al.|[2612.38685](http://arxiv.org/abs/2612.38685)|<span class="null">—</span>|
+|**2026-12-23**|**VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting**|Joonsik Nam et.al.|[2612.38456](http://arxiv.org/abs/2612.38456)|<span class="null">—</span>|
+|**2026-12-23**|**ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS**|Weijie Wang et.al.|[2612.38455](http://arxiv.org/abs/2612.38455)|**[link](https://github.com/ziplab/ZPressor)**|
+|**2026-12-23**|**SelfFence: Training-Free, Self-Calibrated Filtering for Mesh Extraction from Gaussian Splatting**|Yukun Shi et.al.|[2612.38340](http://arxiv.org/abs/2612.38340)|**[link](https://github.com/Ricky-S/SelfFence)**|
+|**2026-12-23**|**SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting**|Devjyoti Chakraborty et.al.|[2612.38330](http://arxiv.org/abs/2612.38330)|<span class="null">—</span>|
+|**2026-12-23**|**4D-CTBakeGS: Baking Photorealistic 4D CT into Eulerian Gaussian Splats**|Haruki Fukuda et.al.|[2612.38326](http://arxiv.org/abs/2612.38326)|**[link](https://github.com/BocchiSlice/4D-CTBakeGS)**|
+|**2026-12-22**|**Painter's GS: Progressive Residual Learning for Gaussian Splatting**|Jongyoon Kim et.al.|[2612.37777](http://arxiv.org/abs/2612.37777)|<span class="null">—</span>|
+|**2026-12-23**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525](http://arxiv.org/abs/2612.37525)|**[link](https://github.com/ZizhuoLi/ReCoLoc)**|
+|**2026-12-22**|**DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset**|Xiang Li et.al.|[2612.37418](http://arxiv.org/abs/2612.37418)|<span class="null">—</span>|
+|**2026-12-22**|**LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking**|Yuan Tang et.al.|[2612.37273](http://arxiv.org/abs/2612.37273)|<span class="null">—</span>|
 |**2026-12-22**|**3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis**|Suhyeon Ha et.al.|[2612.37198](http://arxiv.org/abs/2612.37198)|<span class="null">—</span>|
 |**2026-12-22**|**SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting**|Yi Bao et.al.|[2612.37051](http://arxiv.org/abs/2612.37051)|<span class="null">—</span>|
 |**2026-12-22**|**EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition**|Zijun Che et.al.|[2612.36877](http://arxiv.org/abs/2612.36877)|<span class="null">—</span>|

@@ -1,8 +1,16 @@
 ## SLAM (2026)
-> 281 papers, [archive 2026](./README.md)
+> 289 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|<span class="null">—</span>|
+|**2026-12-22**|**Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions**|Mohamed Gallai et.al.|[2612.36775](http://arxiv.org/abs/2612.36775)|<span class="null">—</span>|
+|**2026-12-21**|**DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction**|Xudong Jiang et.al.|[2612.35478](http://arxiv.org/abs/2612.35478)|**[link](https://github.com/cvg/dmap)**|
+|**2026-12-21**|**RewriteSLAM: Rewriting Visual Memory for a Changing World**|Chang Sun et.al.|[2612.34614](http://arxiv.org/abs/2612.34614)|<span class="null">—</span>|
+|**2026-12-21**|**Multipath-Based SLAM With Gated Cross-Base-Station Extrinsic Feedback**|Zhibo Duan et.al.|[2612.34506](http://arxiv.org/abs/2612.34506)|<span class="null">—</span>|
+|**2026-12-21**|**HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM**|Xuanwei An et.al.|[2612.34292](http://arxiv.org/abs/2612.34292)|<span class="null">—</span>|
+|**2026-12-21**|**Toward Autonomous Navigation for Agriculture Robots in Orchard Farming**|Cong-Thanh Vu et.al.|[2612.33983](http://arxiv.org/abs/2612.33983)|<span class="null">—</span>|
+|**2026-12-20**|**MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera**|Qing Cheng et.al.|[2612.33696](http://arxiv.org/abs/2612.33696)|<span class="null">—</span>|
 |**2026-12-19**|**Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References**|Jiahe Cui et.al.|[2612.32457](http://arxiv.org/abs/2612.32457)|<span class="null">—</span>|
 |**2026-12-19**|**Inspect-IL: Memory-Augmented Imitation Learning for Autonomous Infrastructure Inspection**|Sunwoong Choi et.al.|[2612.32036](http://arxiv.org/abs/2612.32036)|<span class="null">—</span>|
 |**2026-12-18**|**MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM**|Luca Crupi et.al.|[2612.30703](http://arxiv.org/abs/2612.30703)|<span class="null">—</span>|

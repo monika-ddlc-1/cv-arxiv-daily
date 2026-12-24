@@ -1,8 +1,18 @@
 ## World Model (2026)
-> 165 papers, [archive 2026](./README.md)
+> 175 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**MV-JEPA: A World Model for Planning across Observation Conditions**|Kaibo Xiang et.al.|[2612.39254](http://arxiv.org/abs/2612.39254)|**[link](https://github.com/Qingfeng-Liu/MV-JEPA)**|
+|**2026-12-23**|**DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models**|Haobo Li et.al.|[2612.39173](http://arxiv.org/abs/2612.39173)|**[link](https://github.com/robbyant-research/DreamTamer)**|
+|**2026-12-23**|**Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos**|Junlin He et.al.|[2612.39166](http://arxiv.org/abs/2612.39166)|<span class="null">—</span>|
+|**2026-12-23**|**CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking**|Hongrui Liang et.al.|[2612.39117](http://arxiv.org/abs/2612.39117)|**[link](https://github.com/liang208263769-bit/CoastWM)**|
+|**2026-12-23**|**StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render**|Yanzuo Lu et.al.|[2612.39090](http://arxiv.org/abs/2612.39090)|<span class="null">—</span>|
+|**2026-12-23**|**DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics**|Zhizhong Fu et.al.|[2612.38998](http://arxiv.org/abs/2612.38998)|<span class="null">—</span>|
+|**2026-12-23**|**SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow**|Taekhyun Park et.al.|[2612.38982](http://arxiv.org/abs/2612.38982)|<span class="null">—</span>|
+|**2026-12-23**|**Fine-Tuning World Models Without Losing Their Sense of External Forces**|Niraj Pudasaini et.al.|[2612.38820](http://arxiv.org/abs/2612.38820)|<span class="null">—</span>|
+|**2026-12-23**|**IC $^2$ : Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation**|Hong Hong et.al.|[2612.38689](http://arxiv.org/abs/2612.38689)|**[link](https://github.com/honghongdev/ic2)**|
+|**2026-12-23**|**Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation**|Rafael Miguel Andrade Costa et.al.|[2612.38688](http://arxiv.org/abs/2612.38688)|<span class="null">—</span>|
 |**2026-12-22**|**RGBMimic: Direct Humanoid Control from Monocular RGB Video**|Zejian Kang et.al.|[2612.37182](http://arxiv.org/abs/2612.37182)|<span class="null">—</span>|
 |**2026-12-22**|**JEPA Dots 2: Toward General Physical Intelligence**|Xianhao Pan et.al.|[2612.36972](http://arxiv.org/abs/2612.36972)|<span class="null">—</span>|
 |**2026-12-22**|**World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction**|Nan Sun et.al.|[2612.36783](http://arxiv.org/abs/2612.36783)|<span class="null">—</span>|
