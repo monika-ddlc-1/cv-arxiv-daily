@@ -1,8 +1,17 @@
 ## World Model (2026)
-> 175 papers, [archive 2026](./README.md)
+> 184 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents**|Yuanshuai Li et.al.|[2612.41331](http://arxiv.org/abs/2612.41331)|<span class="null">—</span>|
+|**2026-12-24**|**SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model**|Yuqi Chen et.al.|[2612.41259](http://arxiv.org/abs/2612.41259)|<span class="null">—</span>|
+|**2026-12-24**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796](http://arxiv.org/abs/2612.40796)|<span class="null">—</span>|
+|**2026-12-24**|**LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning**|Sihai Liu et.al.|[2612.40732](http://arxiv.org/abs/2612.40732)|**[link](https://github.com/danmo497/LS-JEPA)**|
+|**2026-12-24**|**Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model**|Jipu Li et.al.|[2612.40652](http://arxiv.org/abs/2612.40652)|<span class="null">—</span>|
+|**2026-12-24**|**GRAM: Geometric Relational Action Model for Robotic Manipulation**|Yingji Zhong et.al.|[2612.40603](http://arxiv.org/abs/2612.40603)|<span class="null">—</span>|
+|**2026-12-24**|**JASPER: Joint Action-State Prediction with Embedding Regularization**|Akash Karnatak et.al.|[2612.40588](http://arxiv.org/abs/2612.40588)|<span class="null">—</span>|
+|**2026-12-24**|**Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture**|Yeying Fan et.al.|[2612.40207](http://arxiv.org/abs/2612.40207)|<span class="null">—</span>|
+|**2026-12-24**|**VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB**|Tianyi Yan et.al.|[2612.40194](http://arxiv.org/abs/2612.40194)|<span class="null">—</span>|
 |**2026-12-23**|**MV-JEPA: A World Model for Planning across Observation Conditions**|Kaibo Xiang et.al.|[2612.39254](http://arxiv.org/abs/2612.39254)|**[link](https://github.com/Qingfeng-Liu/MV-JEPA)**|
 |**2026-12-23**|**DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models**|Haobo Li et.al.|[2612.39173](http://arxiv.org/abs/2612.39173)|**[link](https://github.com/robbyant-research/DreamTamer)**|
 |**2026-12-23**|**Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos**|Junlin He et.al.|[2612.39166](http://arxiv.org/abs/2612.39166)|<span class="null">—</span>|
