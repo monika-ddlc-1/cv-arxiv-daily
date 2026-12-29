@@ -1,8 +1,17 @@
 ## World Model (2026)
-> 192 papers, [archive 2026](./README.md)
+> 201 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-27**|**Ananke-WorldModel via Contractive 4D Lorentz Dynamics**|Zhongping Ji et.al.|[2612.43483](http://arxiv.org/abs/2612.43483)|<span class="null">—</span>|
+|**2026-12-27**|**DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling**|Yibiao Hu et.al.|[2612.43260](http://arxiv.org/abs/2612.43260)|<span class="null">—</span>|
+|**2026-12-26**|**PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling**|Yijie Xu et.al.|[2612.42818](http://arxiv.org/abs/2612.42818)|<span class="null">—</span>|
+|**2026-12-26**|**POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation**|Hongming Chen et.al.|[2612.42774](http://arxiv.org/abs/2612.42774)|<span class="null">—</span>|
+|**2026-12-26**|**When Can Local Planning Replace Search in World Models?**|Ashesh Kaji et.al.|[2612.42714](http://arxiv.org/abs/2612.42714)|**[link](https://github.com/ashesh8500/local-planning-world-models)**|
+|**2026-12-26**|**World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics**|Kaixiang Shu et.al.|[2612.42651](http://arxiv.org/abs/2612.42651)|<span class="null">—</span>|
+|**2026-12-26**|**Tunnel Room: Probing What JEPA World Models Preserve**|Yash Dagade et.al.|[2612.42557](http://arxiv.org/abs/2612.42557)|<span class="null">—</span>|
+|**2026-12-26**|**Rank-JEPA: Relative Action Scoring with Latent Prediction Differences**|Ling Chen et.al.|[2612.42507](http://arxiv.org/abs/2612.42507)|<span class="null">—</span>|
+|**2026-12-25**|**A Lyapunov-Based World Model Approach for Tracking-Aware Sensing-Assisted Vehicular Communication Under Random Traffic**|Elaheh Ataeebojd et.al.|[2612.42367](http://arxiv.org/abs/2612.42367)|<span class="null">—</span>|
 |**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Kiymet Akdemir et.al.|[2612.41455](http://arxiv.org/abs/2612.41455)|<span class="null">—</span>|
 |**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](http://arxiv.org/abs/2612.41448)|<span class="null">—</span>|
 |**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|<span class="null">—</span>|

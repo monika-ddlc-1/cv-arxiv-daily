@@ -1,8 +1,18 @@
 ## VLA and VLN (2026)
-> 181 papers, [archive 2026](./README.md)
+> 191 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-27**|**FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models**|Jiawei Gu et.al.|[2612.43532](http://arxiv.org/abs/2612.43532)|<span class="null">—</span>|
+|**2026-12-27**|**From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI**|Zeyu Guo et.al.|[2612.43411](http://arxiv.org/abs/2612.43411)|<span class="null">—</span>|
+|**2026-12-27**|**Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games**|Benedikt Schink et.al.|[2612.43281](http://arxiv.org/abs/2612.43281)|<span class="null">—</span>|
+|**2026-12-27**|**Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots**|Yan Gong et.al.|[2612.43096](http://arxiv.org/abs/2612.43096)|<span class="null">—</span>|
+|**2026-12-26**|**MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents**|Hengyu Shi et.al.|[2612.43021](http://arxiv.org/abs/2612.43021)|**[link](https://github.com/HumyuShi/MidRobo)**|
+|**2026-12-26**|**CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object**|Sunny Raj et.al.|[2612.42946](http://arxiv.org/abs/2612.42946)|**[link](https://github.com/sunnyraj10411/CRANE)**|
+|**2026-12-26**|**POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation**|Hongming Chen et.al.|[2612.42774](http://arxiv.org/abs/2612.42774)|<span class="null">—</span>|
+|**2026-12-26**|**LIBERO-Lens: Benchmarking Vision-Language-Action Models under Lens Contamination**|Shangquan Sun et.al.|[2612.42555](http://arxiv.org/abs/2612.42555)|<span class="null">—</span>|
+|**2026-12-26**|**Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation**|Zhenchen Dong et.al.|[2612.42549](http://arxiv.org/abs/2612.42549)|<span class="null">—</span>|
+|**2026-12-26**|**ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes**|Tsung-Lung Yang et.al.|[2612.42533](http://arxiv.org/abs/2612.42533)|<span class="null">—</span>|
 |**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454](http://arxiv.org/abs/2612.41454)|**[link](https://github.com/iPPLab/WAM-vs-VLA)**|
 |**2026-12-24**|**Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections**|Jiho Choi et.al.|[2612.41273](http://arxiv.org/abs/2612.41273)|<span class="null">—</span>|
 |**2026-12-24**|**MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs**|Yifan Chang et.al.|[2612.41128](http://arxiv.org/abs/2612.41128)|<span class="null">—</span>|

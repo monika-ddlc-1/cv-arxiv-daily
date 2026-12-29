@@ -1,8 +1,11 @@
 ## 3D Reconstruction (2026)
-> 130 papers, [archive 2026](./README.md)
+> 133 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-25**|**SLALOM: Streaming Localization And Long-term Object Mapping from Video**|Tom Fischer et.al.|[2612.42257](http://arxiv.org/abs/2612.42257)|<span class="null">—</span>|
+|**2026-12-25**|**TerraWeld: Persistent 3D Worlds from Imperfect Generated Views**|Yuning Gong et.al.|[2612.42213](http://arxiv.org/abs/2612.42213)|<span class="null">—</span>|
+|**2026-12-25**|**Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction**|ShaoWei Huang et.al.|[2612.41763](http://arxiv.org/abs/2612.41763)|<span class="null">—</span>|
 |**2026-12-24**|**GeoPlan: Geometric Foundation Model as a Planner**|Zanming Huang et.al.|[2612.41410](http://arxiv.org/abs/2612.41410)|<span class="null">—</span>|
 |**2026-12-24**|**Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging**|Adam Betis et.al.|[2612.40637](http://arxiv.org/abs/2612.40637)|<span class="null">—</span>|
 |**2026-12-23**|**Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention**|Sanjeev Manivannan et.al.|[2612.39658](http://arxiv.org/abs/2612.39658)|<span class="null">—</span>|

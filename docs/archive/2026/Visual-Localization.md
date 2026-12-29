@@ -1,8 +1,11 @@
 ## Visual Localization (2026)
-> 277 papers, [archive 2026](./README.md)
+> 280 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-26**|**CARL: Learning Calibratable EEG Representations for Cross-Subject EEG-to-Image Retrieval**|Lukun Wu et.al.|[2612.42712](http://arxiv.org/abs/2612.42712)|<span class="null">—</span>|
+|**2026-12-25**|**SLALOM: Streaming Localization And Long-term Object Mapping from Video**|Tom Fischer et.al.|[2612.42257](http://arxiv.org/abs/2612.42257)|<span class="null">—</span>|
+|**2026-12-24**|**AGE: Aggregating Generations as Evidence for Composed Image Retrieval**|Yizheng Huang et.al.|[2612.41543](http://arxiv.org/abs/2612.41543)|<span class="null">—</span>|
 |**2026-12-23**|**When Combining Sources Improves Estimation but Hurts Retrieval**|Anuar Aimoldin et.al.|[2612.39071](http://arxiv.org/abs/2612.39071)|<span class="null">—</span>|
 |**2026-12-23**|**Repair Inference after Representation-Alignment Failure**|Qunjie Huang et.al.|[2612.38591](http://arxiv.org/abs/2612.38591)|<span class="null">—</span>|
 |**2026-12-23**|**Composed Document Image Retrieval via Edit-Localized Patch Prediction**|Samyak Rawlekar et.al.|[2612.38339](http://arxiv.org/abs/2612.38339)|<span class="null">—</span>|

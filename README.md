@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -32,7 +32,7 @@
 
 |Year|SLAM|SFM|Visual Localization|Keypoint Detection|Image Matching|NeRF|Gaussian Splatting|3D Reconstruction|World Model|VLA and VLN|NLOS Radar|Occlusion-Aware Tracking|Pedestrian Motion Prediction|Radar Multipath|Target Existence Probability|Occlusion-Aware Risk Assessment|Micro-Doppler|Radar Human Activity Recognition|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[295](./docs/archive/2026/SLAM.md)|[176](./docs/archive/2026/SFM.md)|[277](./docs/archive/2026/Visual-Localization.md)|[48](./docs/archive/2026/Keypoint-Detection.md)|[94](./docs/archive/2026/Image-Matching.md)|[176](./docs/archive/2026/NeRF.md)|[170](./docs/archive/2026/Gaussian-Splatting.md)|[130](./docs/archive/2026/3D-Reconstruction.md)|[192](./docs/archive/2026/World-Model.md)|[181](./docs/archive/2026/VLA-and-VLN.md)|[5](./docs/archive/2026/NLOS-Radar.md)|[8](./docs/archive/2026/Occlusion-Aware-Tracking.md)|[10](./docs/archive/2026/Pedestrian-Motion-Prediction.md)|[2](./docs/archive/2026/Radar-Multipath.md)|[10](./docs/archive/2026/Target-Existence-Probability.md)|[10](./docs/archive/2026/Occlusion-Aware-Risk-Assessment.md)|[11](./docs/archive/2026/Micro-Doppler.md)|[5](./docs/archive/2026/Radar-Human-Activity-Recognition.md)|
+|[2026](./docs/archive/2026/README.md)|[298](./docs/archive/2026/SLAM.md)|[176](./docs/archive/2026/SFM.md)|[280](./docs/archive/2026/Visual-Localization.md)|[48](./docs/archive/2026/Keypoint-Detection.md)|[94](./docs/archive/2026/Image-Matching.md)|[177](./docs/archive/2026/NeRF.md)|[180](./docs/archive/2026/Gaussian-Splatting.md)|[133](./docs/archive/2026/3D-Reconstruction.md)|[201](./docs/archive/2026/World-Model.md)|[191](./docs/archive/2026/VLA-and-VLN.md)|[5](./docs/archive/2026/NLOS-Radar.md)|[8](./docs/archive/2026/Occlusion-Aware-Tracking.md)|[10](./docs/archive/2026/Pedestrian-Motion-Prediction.md)|[2](./docs/archive/2026/Radar-Multipath.md)|[10](./docs/archive/2026/Target-Existence-Probability.md)|[10](./docs/archive/2026/Occlusion-Aware-Risk-Assessment.md)|[12](./docs/archive/2026/Micro-Doppler.md)|[5](./docs/archive/2026/Radar-Human-Activity-Recognition.md)|
 |[2025](./docs/archive/2025/README.md)|[507](./docs/archive/2025/SLAM.md)|[647](./docs/archive/2025/SFM.md)|[1845](./docs/archive/2025/Visual-Localization.md)|[262](./docs/archive/2025/Keypoint-Detection.md)|[1066](./docs/archive/2025/Image-Matching.md)|[366](./docs/archive/2025/NeRF.md)|||||[3](./docs/archive/2025/NLOS-Radar.md)|[3](./docs/archive/2025/Occlusion-Aware-Tracking.md)||||||[5](./docs/archive/2025/Radar-Human-Activity-Recognition.md)|
 |[2024](./docs/archive/2024/README.md)|[317](./docs/archive/2024/SLAM.md)|[163](./docs/archive/2024/SFM.md)|[378](./docs/archive/2024/Visual-Localization.md)|[67](./docs/archive/2024/Keypoint-Detection.md)|[95](./docs/archive/2024/Image-Matching.md)|[693](./docs/archive/2024/NeRF.md)|||||[1](./docs/archive/2024/NLOS-Radar.md)|||[1](./docs/archive/2024/Radar-Multipath.md)|||||
 |[2023](./docs/archive/2023/README.md)|[79](./docs/archive/2023/SLAM.md)|[75](./docs/archive/2023/SFM.md)|[351](./docs/archive/2023/Visual-Localization.md)|[93](./docs/archive/2023/Keypoint-Detection.md)|[91](./docs/archive/2023/Image-Matching.md)|[583](./docs/archive/2023/NeRF.md)|||||[1](./docs/archive/2023/NLOS-Radar.md)|||[1](./docs/archive/2023/Radar-Multipath.md)|||||
@@ -44,6 +44,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-25**|**DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping**|Xiaoyi Zhong et.al.|[2612.41852](http://arxiv.org/abs/2612.41852)|null|
+|**2026-12-25**|**HippoMapping: A Hippocampal-Inspired Cognitive Mapping**|Duc Pham et.al.|[2612.41645](http://arxiv.org/abs/2612.41645)|null|
+|**2026-12-25**|**Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory**|Marcus Abate et.al.|[2612.41628](http://arxiv.org/abs/2612.41628)|null|
 |**2026-12-24**|**GeoMo: Geometry Is Enough for Camera-Motion Recognition**|Zeteng Lin et.al.|[2612.41154](http://arxiv.org/abs/2612.41154)|null|
 |**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](http://arxiv.org/abs/2612.41122)|null|
 |**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou et.al.|[2612.41073](http://arxiv.org/abs/2612.41073)|null|
@@ -241,13 +244,10 @@
 |**2026-03-30**|**A Classification of Heterogeneity in Uncrewed Vehicle Swarms and the Effects of Its Inclusion on Overall Swarm Resilience**|Abhishek Joshi et.al.|[2603.28831](http://arxiv.org/abs/2603.28831)|null|
 |**2026-03-30**|**Ghost-FWL: A Large-Scale Full-Waveform LiDAR Dataset for Ghost Detection and Removal**|Kazuma Ikeda et.al.|[2603.28224](http://arxiv.org/abs/2603.28224)|null|
 |**2026-03-30**|**On the Role of Encoder Depth: Pruning Whisper and LoRA Fine-Tuning in SLAM-ASR**|Ganesh Pavan Kartikeya Bharadwaj Kolluri et.al.|[2603.27981](http://arxiv.org/abs/2603.27981)|null|
-|**2026-03-29**|**GS3LAM: Gaussian Semantic Splatting SLAM**|Linfei Li et.al.|[2603.27781](http://arxiv.org/abs/2603.27781)|null|
-|**2026-03-26**|**Unblur-SLAM: Dense Neural SLAM for Blurry Inputs**|Qi Zhang et.al.|[2603.26810](http://arxiv.org/abs/2603.26810)|null|
-|**2026-03-26**|**Massive Parallel Deep Reinforcement Learning for Active SLAM**|Martín Arce Llobera et.al.|[2603.25834](http://arxiv.org/abs/2603.25834)|null|
 
-> Showing the latest 200 of 1553 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 1556 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## SFM
 
@@ -456,12 +456,15 @@
 
 > Showing the latest 200 of 1134 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Visual Localization
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-26**|**CARL: Learning Calibratable EEG Representations for Cross-Subject EEG-to-Image Retrieval**|Lukun Wu et.al.|[2612.42712](http://arxiv.org/abs/2612.42712)|null|
+|**2026-12-25**|**SLALOM: Streaming Localization And Long-term Object Mapping from Video**|Tom Fischer et.al.|[2612.42257](http://arxiv.org/abs/2612.42257)|null|
+|**2026-12-24**|**AGE: Aggregating Generations as Evidence for Composed Image Retrieval**|Yizheng Huang et.al.|[2612.41543](http://arxiv.org/abs/2612.41543)|null|
 |**2026-12-23**|**When Combining Sources Improves Estimation but Hurts Retrieval**|Anuar Aimoldin et.al.|[2612.39071](http://arxiv.org/abs/2612.39071)|null|
 |**2026-12-23**|**Repair Inference after Representation-Alignment Failure**|Qunjie Huang et.al.|[2612.38591](http://arxiv.org/abs/2612.38591)|null|
 |**2026-12-23**|**Composed Document Image Retrieval via Edit-Localized Patch Prediction**|Samyak Rawlekar et.al.|[2612.38339](http://arxiv.org/abs/2612.38339)|null|
@@ -659,13 +662,10 @@
 |**2026-03-17**|**HMAR: Hierarchical Modality-Aware Expert and Dynamic Routing Medical Image Retrieval Architecture**|Aojie Yuan et.al.|[2603.16679](http://arxiv.org/abs/2603.16679)|null|
 |**2026-03-17**|**Rethinking Pose Refinement in 3D Gaussian Splatting under Pose Prior and Geometric Uncertainty**|Mangyu Kong et.al.|[2603.16538](http://arxiv.org/abs/2603.16538)|null|
 |**2026-03-18**|**VisBrowse-Bench: Benchmarking Visual-Native Search for Multimodal Browsing Agents**|Zhengbo Zhang et.al.|[2603.16289](http://arxiv.org/abs/2603.16289)|null|
-|**2026-03-14**|**Evaluation of Visual Place Recognition Methods for Image Pair Retrieval in 3D Vision and Robotics**|Dennis Haitz et.al.|[2603.13917](http://arxiv.org/abs/2603.13917)|null|
-|**2026-03-14**|**Sky2Ground: A Benchmark for Site Modeling under Varying Altitude**|Zengyan Wang et.al.|[2603.13740](http://arxiv.org/abs/2603.13740)|null|
-|**2026-03-13**|**A Closed-Form Solution for Debiasing Vision-Language Models with Utility Guarantees Across Modalities and Tasks**|Tangzheng Lian et.al.|[2603.12998](http://arxiv.org/abs/2603.12998)|null|
 
-> Showing the latest 200 of 3123 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 3126 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Keypoint Detection
 
@@ -874,7 +874,7 @@
 
 > Showing the latest 200 of 575 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Image Matching
 
@@ -1083,12 +1083,13 @@
 
 > Showing the latest 200 of 1439 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## NeRF
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-26**|**TraNeRF: Fast Transmittance-Based Rendering of Neural Radiance Fields**|Mohammad Ali Moghimi et.al.|[2612.42674](http://arxiv.org/abs/2612.42674)|null|
 |**2026-12-23**|**Sampling by Target-Neighborhood Sensitivity for Accelerated Implicit Neural Representations**|Wei Zuo et.al.|[2612.38443](http://arxiv.org/abs/2612.38443)|null|
 |**2026-12-22**|**3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis**|Suhyeon Ha et.al.|[2612.37198](http://arxiv.org/abs/2612.37198)|null|
 |**2026-12-22**|**OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting**|Filippo Bartolucci et.al.|[2612.36625](http://arxiv.org/abs/2612.36625)|null|
@@ -1288,16 +1289,25 @@
 |**2025-12-04**|**Gaussian Entropy Fields: Driving Adaptive Sparsity in 3D Gaussian Optimization**|Hong Kuang et.al.|[2512.04542](http://arxiv.org/abs/2512.04542)|null|
 |**2025-12-03**|**Radiance Meshes for Volumetric Reconstruction**|Alexander Mai et.al.|[2512.04076](http://arxiv.org/abs/2512.04076)|null|
 |**2025-12-03**|**What Is The Best 3D Scene Representation for Robotics? From Geometric to Foundation Models**|Tianchen Deng et.al.|[2512.03422](http://arxiv.org/abs/2512.03422)|null|
-|**2025-12-02**|**Flux4D: Flow-based Unsupervised 4D Reconstruction**|Jingkang Wang et.al.|[2512.03210](http://arxiv.org/abs/2512.03210)|null|
 
-> Showing the latest 200 of 1968 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 1969 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Gaussian Splatting
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-26**|**OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation**|Shizheng Zhou et.al.|[2612.42952](http://arxiv.org/abs/2612.42952)|null|
+|**2026-12-26**|**How Small a Change Can We Trust in the Dark? Differential Gaussian Splatting for Deformation Monitoring**|Shaoqiu Lyu et.al.|[2612.42733](http://arxiv.org/abs/2612.42733)|null|
+|**2026-12-26**|**Hybrid Mesh and Gaussian Representations for Efficient Rendering of Radiance Fields**|Victor Rong et.al.|[2612.42598](http://arxiv.org/abs/2612.42598)|null|
+|**2026-12-26**|**MERIT-GS: Measured Rate Allocation over Importance Tiers for Post-Training 3D Gaussian Splatting Compression**|Mehrdad Teratani et.al.|[2612.42563](http://arxiv.org/abs/2612.42563)|null|
+|**2026-12-25**|**AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes**|Yuxiang Zhong et.al.|[2612.42302](http://arxiv.org/abs/2612.42302)|null|
+|**2026-12-25**|**AGE: Agentic Gaussian Editing in 3D Scenarios**|Hao Qin et.al.|[2612.42191](http://arxiv.org/abs/2612.42191)|null|
+|**2026-12-25**|**Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting**|Joan Bernaus Casadesús et.al.|[2612.42018](http://arxiv.org/abs/2612.42018)|null|
+|**2026-12-25**|**ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting**|Xu Wang et.al.|[2612.41929](http://arxiv.org/abs/2612.41929)|**[link](https://github.com/CCSunrain/ACGaussian)**|
+|**2026-12-25**|**WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids**|Lingjun Zhao et.al.|[2612.41737](http://arxiv.org/abs/2612.41737)|null|
+|**2026-12-25**|**PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction**|Yixuan Han et.al.|[2612.41679](http://arxiv.org/abs/2612.41679)|null|
 |**2026-12-24**|**Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation**|Gilhan Park et.al.|[2612.41358](http://arxiv.org/abs/2612.41358)|null|
 |**2026-12-24**|**C $^3$ Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting**|Jiazhen Dong et.al.|[2612.41138](http://arxiv.org/abs/2612.41138)|null|
 |**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](http://arxiv.org/abs/2612.41122)|null|
@@ -1469,12 +1479,15 @@
 |**2026-10-09**|**ManeuverFlow: Maneuver Hypothesis Generation with Future Evidence for Trajectory Evaluation and Refinement in End-to-End Autonomous Driving**|Yuhao Wei et.al.|[2610.13409](http://arxiv.org/abs/2610.13409)|**[link](https://github.com/wyh-autonomy/maneuverflow)**|
 |**2026-10-09**|**NovaSplat: Model-Free 6D Object Pose Estimation via 3D Gaussian Splatting Onboarding and Refinement**|Georgios Floros et.al.|[2610.13309](http://arxiv.org/abs/2610.13309)|**[link](https://github.com/POSE-Lab/novasplat)**|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## 3D Reconstruction
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-25**|**SLALOM: Streaming Localization And Long-term Object Mapping from Video**|Tom Fischer et.al.|[2612.42257](http://arxiv.org/abs/2612.42257)|null|
+|**2026-12-25**|**TerraWeld: Persistent 3D Worlds from Imperfect Generated Views**|Yuning Gong et.al.|[2612.42213](http://arxiv.org/abs/2612.42213)|null|
+|**2026-12-25**|**Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction**|ShaoWei Huang et.al.|[2612.41763](http://arxiv.org/abs/2612.41763)|null|
 |**2026-12-24**|**GeoPlan: Geometric Foundation Model as a Planner**|Zanming Huang et.al.|[2612.41410](http://arxiv.org/abs/2612.41410)|null|
 |**2026-12-24**|**Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging**|Adam Betis et.al.|[2612.40637](http://arxiv.org/abs/2612.40637)|null|
 |**2026-12-23**|**Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention**|Sanjeev Manivannan et.al.|[2612.39658](http://arxiv.org/abs/2612.39658)|null|
@@ -1606,12 +1619,21 @@
 |**2026-10-08**|**SatFix: Absolute Visual Localization of UAVs in Satellite Maps from a Single Oblique Image**|Jiarui Zeng et.al.|[2610.11049](http://arxiv.org/abs/2610.11049)|null|
 |**2026-10-07**|**LVSPM: Long Sequence View Synthesis and Pose Estimation Model**|Xi Chen et.al.|[2610.10960](http://arxiv.org/abs/2610.10960)|**[link](https://github.com/Burningdust21/LVSPM)**|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## World Model
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-27**|**Ananke-WorldModel via Contractive 4D Lorentz Dynamics**|Zhongping Ji et.al.|[2612.43483](http://arxiv.org/abs/2612.43483)|null|
+|**2026-12-27**|**DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling**|Yibiao Hu et.al.|[2612.43260](http://arxiv.org/abs/2612.43260)|null|
+|**2026-12-26**|**PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling**|Yijie Xu et.al.|[2612.42818](http://arxiv.org/abs/2612.42818)|null|
+|**2026-12-26**|**POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation**|Hongming Chen et.al.|[2612.42774](http://arxiv.org/abs/2612.42774)|null|
+|**2026-12-26**|**When Can Local Planning Replace Search in World Models?**|Ashesh Kaji et.al.|[2612.42714](http://arxiv.org/abs/2612.42714)|**[link](https://github.com/ashesh8500/local-planning-world-models)**|
+|**2026-12-26**|**World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics**|Kaixiang Shu et.al.|[2612.42651](http://arxiv.org/abs/2612.42651)|null|
+|**2026-12-26**|**Tunnel Room: Probing What JEPA World Models Preserve**|Yash Dagade et.al.|[2612.42557](http://arxiv.org/abs/2612.42557)|null|
+|**2026-12-26**|**Rank-JEPA: Relative Action Scoring with Latent Prediction Differences**|Ling Chen et.al.|[2612.42507](http://arxiv.org/abs/2612.42507)|null|
+|**2026-12-25**|**A Lyapunov-Based World Model Approach for Tracking-Aware Sensing-Assisted Vehicular Communication Under Random Traffic**|Elaheh Ataeebojd et.al.|[2612.42367](http://arxiv.org/abs/2612.42367)|null|
 |**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Kiymet Akdemir et.al.|[2612.41455](http://arxiv.org/abs/2612.41455)|null|
 |**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](http://arxiv.org/abs/2612.41448)|null|
 |**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|null|
@@ -1803,14 +1825,25 @@
 |**2026-10-09**|**Beyond Successful Robot Demonstrations: Learning from Human Interactions and Modeling Failure Dynamics**|Peiyan Tu et.al.|[2610.13522](http://arxiv.org/abs/2610.13522)|null|
 |**2026-10-09**|**Beyond Temporal Proximity: Explanatory World Models for Credit Assignment in Reinforcement Learning**|Oriol Corcoll et.al.|[2610.13504](http://arxiv.org/abs/2610.13504)|null|
 |**2026-10-09**|**ManeuverFlow: Maneuver Hypothesis Generation with Future Evidence for Trajectory Evaluation and Refinement in End-to-End Autonomous Driving**|Yuhao Wei et.al.|[2610.13409](http://arxiv.org/abs/2610.13409)|**[link](https://github.com/wyh-autonomy/maneuverflow)**|
-|**2026-10-09**|**Golden Anchor for Video Generation**|Jinyuan Xu et.al.|[2610.13217](http://arxiv.org/abs/2610.13217)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+> Showing the latest 200 of 201 papers, see the [archive](#archive) for all.
+
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## VLA and VLN
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-27**|**FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models**|Jiawei Gu et.al.|[2612.43532](http://arxiv.org/abs/2612.43532)|null|
+|**2026-12-27**|**From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI**|Zeyu Guo et.al.|[2612.43411](http://arxiv.org/abs/2612.43411)|null|
+|**2026-12-27**|**Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games**|Benedikt Schink et.al.|[2612.43281](http://arxiv.org/abs/2612.43281)|null|
+|**2026-12-27**|**Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots**|Yan Gong et.al.|[2612.43096](http://arxiv.org/abs/2612.43096)|null|
+|**2026-12-26**|**MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents**|Hengyu Shi et.al.|[2612.43021](http://arxiv.org/abs/2612.43021)|**[link](https://github.com/HumyuShi/MidRobo)**|
+|**2026-12-26**|**CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object**|Sunny Raj et.al.|[2612.42946](http://arxiv.org/abs/2612.42946)|**[link](https://github.com/sunnyraj10411/CRANE)**|
+|**2026-12-26**|**POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation**|Hongming Chen et.al.|[2612.42774](http://arxiv.org/abs/2612.42774)|null|
+|**2026-12-26**|**LIBERO-Lens: Benchmarking Vision-Language-Action Models under Lens Contamination**|Shangquan Sun et.al.|[2612.42555](http://arxiv.org/abs/2612.42555)|null|
+|**2026-12-26**|**Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation**|Zhenchen Dong et.al.|[2612.42549](http://arxiv.org/abs/2612.42549)|null|
+|**2026-12-26**|**ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes**|Tsung-Lung Yang et.al.|[2612.42533](http://arxiv.org/abs/2612.42533)|null|
 |**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454](http://arxiv.org/abs/2612.41454)|**[link](https://github.com/iPPLab/WAM-vs-VLA)**|
 |**2026-12-24**|**Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections**|Jiho Choi et.al.|[2612.41273](http://arxiv.org/abs/2612.41273)|null|
 |**2026-12-24**|**MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs**|Yifan Chang et.al.|[2612.41128](http://arxiv.org/abs/2612.41128)|null|
@@ -1993,7 +2026,7 @@
 |**2026-10-09**|**Forward Dynamics Models**|Zipei Ma et.al.|[2610.13117](http://arxiv.org/abs/2610.13117)|null|
 |**2026-10-09**|**Robust Vision-Language Navigation with Awareness of Instruction-Execution Progress**|Jiagan Huang et.al.|[2610.13104](http://arxiv.org/abs/2610.13104)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## NLOS Radar
 
@@ -2011,7 +2044,7 @@
 |**2023-06-16**|**Perfect Plane-Wave to Surface-Wave Coupler Enabled Teleporting Conformal Metasurfaces**|Jordan Budhu et.al.|[2306.08019](http://arxiv.org/abs/2306.08019)|null|
 |**2021-01-29**|**Sparsity Based Autoencoders for Denoising Cluttered Radar Signatures**|Shobha Sundar Ram et.al.|[2101.12445](http://arxiv.org/abs/2101.12445)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Occlusion-Aware Tracking
 
@@ -2029,7 +2062,7 @@
 |**2025-08-13**|**TOTNet: Occlusion-Aware Temporal Tracking for Robust Ball Detection in Sports Videos**|Hao Xu et.al.|[2508.09650](http://arxiv.org/abs/2508.09650)|**[link](https://github.com/AugustRushG/TOTNet)**|
 |**2025-04-16**|**CoMotion: Concurrent Multi-person 3D Motion**|Alejandro Newell et.al.|[2504.12186](http://arxiv.org/abs/2504.12186)|**[link](https://github.com/apple/ml-comotion)**|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Pedestrian Motion Prediction
 
@@ -2046,7 +2079,7 @@
 |**2026-09-07**|**CrowdTraj: A Benchmark for Dense Crowd Trajectory Prediction in Realistic Crowded Environments**|Antonius Bima Murti Wijaya et.al.|[2609.07685](http://arxiv.org/abs/2609.07685)|null|
 |**2026-09-05**|**EgoNeMo: Transferable Map of Pedestrian Dynamics via Egocentric LiDAR Scan**|Azusa Sawada et.al.|[2609.06195](http://arxiv.org/abs/2609.06195)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Radar Multipath
 
@@ -2058,7 +2091,7 @@
 |**2023-07-10**|**RaPlace: Place Recognition for Imaging Radar using Radon Transform and Mutable Threshold**|Hyesu Jang et.al.|[2307.04321](http://arxiv.org/abs/2307.04321)|null|
 |**2011-03-26**|**OMP-type Algorithm with Structured Sparsity Patterns for Multipath Radar Signals**|Tabea Rebafka et.al.|[1103.5158](http://arxiv.org/abs/1103.5158)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Target Existence Probability
 
@@ -2075,7 +2108,7 @@
 |**2026-08-10**|**An Extended Object Poisson Multi-Bernoulli Filter with Zero-Inflated Poisson Measurement Model Using Belief Propagation**|Xueqi Qiu et.al.|[2605.25316](http://arxiv.org/abs/2605.25316)|null|
 |**2026-04-05**|**Measurement driven birth model for the generalized labeled multi-Bernoulli filter**|S Lin et.al.|[2604.03918](http://arxiv.org/abs/2604.03918)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Occlusion-Aware Risk Assessment
 
@@ -2092,12 +2125,13 @@
 |**2026-02-27**|**Towards Intelligible Human-Robot Interaction: An Active Inference Approach to Occluded Pedestrian Scenarios**|Kai Chen et.al.|[2602.23109](http://arxiv.org/abs/2602.23109)|null|
 |**2026-12-16**|**Don't double it: Efficient Agent Prediction in Occlusions**|Anna Rothenhäusler et.al.|[2601.21504](http://arxiv.org/abs/2601.21504)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Micro-Doppler
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-27**|**Use, Fuse, but Reduce: Low-Parametric Range-Doppler and Range-Angle Feature Fusion for mmWave Hand Gesture Recognition**|Gaurav Jaswal et.al.|[2612.43256](http://arxiv.org/abs/2612.43256)|null|
 |**2026-12-23**|**ReDO: Radar Ego-Velocity Estimation by Learning and Refining Doppler Evidence**|Tingwei Chen et.al.|[2612.39250](http://arxiv.org/abs/2612.39250)|null|
 |**2026-12-17**|**Repeater Jamming Discrimination in the Instantaneous Correlation Domain via Relative Doppler Spectrum**|Xinan Zheng et.al.|[2612.27826](http://arxiv.org/abs/2612.27826)|null|
 |**2026-12-13**|**Empirical Analysis and Modeling of UAV Micro-Doppler Features for 6G ISAC Channels**|Yuanpeng Pei et.al.|[2612.20463](http://arxiv.org/abs/2612.20463)|null|
@@ -2110,7 +2144,7 @@
 |**2026-12-22**|**4D Point Splatting for mmWave Radar Micro-Doppler Differentiable Rendering and Novel Motion Synthesis**|Adnan Armouti et.al.|[2611.08342](http://arxiv.org/abs/2611.08342)|null|
 |**2026-11-03**|**A Universal Raw-IQ Radar Encoder for Cross-Sensor Human Sensing**|Jonas Leo Mueller et.al.|[2611.04534](http://arxiv.org/abs/2611.04534)|**[link](https://github.com/jonasmueler/UniversalRadarEncoder_WACV)**|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Radar Human Activity Recognition
 
@@ -2127,7 +2161,7 @@
 |**2025-10-26**|**Neural-HAR: A Dimension-Gated CNN Accelerator for Real-Time Radar Human Activity Recognition**|Yizhuo Wu et.al.|[2510.22772](http://arxiv.org/abs/2510.22772)|**[link](https://github.com/lab-emi/AIRHAR)**|
 |**2025-09-27**|**Spatiotemporal Radar Gesture Recognition with Hybrid Spiking Neural Networks: Balancing Accuracy and Efficiency**|Riccardo Mazzieri et.al.|[2509.23303](http://arxiv.org/abs/2509.23303)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors

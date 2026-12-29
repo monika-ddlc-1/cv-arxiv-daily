@@ -1,8 +1,18 @@
 ## Gaussian Splatting (2026)
-> 170 papers, [archive 2026](./README.md)
+> 180 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-26**|**OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation**|Shizheng Zhou et.al.|[2612.42952](http://arxiv.org/abs/2612.42952)|<span class="null">—</span>|
+|**2026-12-26**|**How Small a Change Can We Trust in the Dark? Differential Gaussian Splatting for Deformation Monitoring**|Shaoqiu Lyu et.al.|[2612.42733](http://arxiv.org/abs/2612.42733)|<span class="null">—</span>|
+|**2026-12-26**|**Hybrid Mesh and Gaussian Representations for Efficient Rendering of Radiance Fields**|Victor Rong et.al.|[2612.42598](http://arxiv.org/abs/2612.42598)|<span class="null">—</span>|
+|**2026-12-26**|**MERIT-GS: Measured Rate Allocation over Importance Tiers for Post-Training 3D Gaussian Splatting Compression**|Mehrdad Teratani et.al.|[2612.42563](http://arxiv.org/abs/2612.42563)|<span class="null">—</span>|
+|**2026-12-25**|**AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes**|Yuxiang Zhong et.al.|[2612.42302](http://arxiv.org/abs/2612.42302)|<span class="null">—</span>|
+|**2026-12-25**|**AGE: Agentic Gaussian Editing in 3D Scenarios**|Hao Qin et.al.|[2612.42191](http://arxiv.org/abs/2612.42191)|<span class="null">—</span>|
+|**2026-12-25**|**Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting**|Joan Bernaus Casadesús et.al.|[2612.42018](http://arxiv.org/abs/2612.42018)|<span class="null">—</span>|
+|**2026-12-25**|**ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting**|Xu Wang et.al.|[2612.41929](http://arxiv.org/abs/2612.41929)|**[link](https://github.com/CCSunrain/ACGaussian)**|
+|**2026-12-25**|**WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids**|Lingjun Zhao et.al.|[2612.41737](http://arxiv.org/abs/2612.41737)|<span class="null">—</span>|
+|**2026-12-25**|**PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction**|Yixuan Han et.al.|[2612.41679](http://arxiv.org/abs/2612.41679)|<span class="null">—</span>|
 |**2026-12-24**|**Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation**|Gilhan Park et.al.|[2612.41358](http://arxiv.org/abs/2612.41358)|<span class="null">—</span>|
 |**2026-12-24**|**C $^3$ Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting**|Jiazhen Dong et.al.|[2612.41138](http://arxiv.org/abs/2612.41138)|<span class="null">—</span>|
 |**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](http://arxiv.org/abs/2612.41122)|<span class="null">—</span>|
