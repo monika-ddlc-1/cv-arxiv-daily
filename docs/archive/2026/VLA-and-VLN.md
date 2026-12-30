@@ -1,8 +1,18 @@
 ## VLA and VLN (2026)
-> 191 papers, [archive 2026](./README.md)
+> 201 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**When and How to Apply Visual Instructions for Vision-Language-Action Models**|Aleksander Wojsz et.al.|[2612.46896](http://arxiv.org/abs/2612.46896)|<span class="null">—</span>|
+|**2026-12-29**|**Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations**|Mingxi Jiang et.al.|[2612.46774](http://arxiv.org/abs/2612.46774)|<span class="null">—</span>|
+|**2026-12-29**|**RegICL: In-Context Robot Learning with Region-Level Retrieval**|Ningwei Bai et.al.|[2612.46574](http://arxiv.org/abs/2612.46574)|<span class="null">—</span>|
+|**2026-12-29**|**DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding**|Yanyan Zhang et.al.|[2612.46521](http://arxiv.org/abs/2612.46521)|<span class="null">—</span>|
+|**2026-12-29**|**When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models**|Huawei Ji et.al.|[2612.46477](http://arxiv.org/abs/2612.46477)|<span class="null">—</span>|
+|**2026-12-29**|**Deixis: Following Counterfactual Robot Instructions through Two Points**|Zijie Jin et.al.|[2612.46275](http://arxiv.org/abs/2612.46275)|<span class="null">—</span>|
+|**2026-12-29**|**AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving**|Yihuan Wang et.al.|[2612.46243](http://arxiv.org/abs/2612.46243)|<span class="null">—</span>|
+|**2026-12-29**|**BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications**|Dahui Gao et.al.|[2612.46224](http://arxiv.org/abs/2612.46224)|<span class="null">—</span>|
+|**2026-12-29**|**TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation**|Shilin Zhu et.al.|[2612.46047](http://arxiv.org/abs/2612.46047)|<span class="null">—</span>|
+|**2026-12-29**|**Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning**|Xinlei Li et.al.|[2612.46019](http://arxiv.org/abs/2612.46019)|**[link](https://github.com/Xinleilijonathan/gripper-cut-audit)**|
 |**2026-12-27**|**FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models**|Jiawei Gu et.al.|[2612.43532](http://arxiv.org/abs/2612.43532)|<span class="null">—</span>|
 |**2026-12-27**|**From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI**|Zeyu Guo et.al.|[2612.43411](http://arxiv.org/abs/2612.43411)|<span class="null">—</span>|
 |**2026-12-27**|**Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games**|Benedikt Schink et.al.|[2612.43281](http://arxiv.org/abs/2612.43281)|<span class="null">—</span>|

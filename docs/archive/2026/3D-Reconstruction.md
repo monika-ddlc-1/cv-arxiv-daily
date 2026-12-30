@@ -1,8 +1,15 @@
 ## 3D Reconstruction (2026)
-> 133 papers, [archive 2026](./README.md)
+> 140 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models**|Sammam Mahdi et.al.|[2612.46169](http://arxiv.org/abs/2612.46169)|<span class="null">—</span>|
+|**2026-12-29**|**Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction**|Yi Huang et.al.|[2612.46116](http://arxiv.org/abs/2612.46116)|<span class="null">—</span>|
+|**2026-12-29**|**VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering**|Zhijie Zheng et.al.|[2612.45778](http://arxiv.org/abs/2612.45778)|<span class="null">—</span>|
+|**2026-12-28**|**Fast Active Reconstruction by Omnidirectional View**|Hao Hu et.al.|[2612.45434](http://arxiv.org/abs/2612.45434)|**[link](https://github.com/Insta360-Research-Team/FAR)**|
+|**2026-12-28**|**VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos**|Vinayak Gupta et.al.|[2612.45341](http://arxiv.org/abs/2612.45341)|<span class="null">—</span>|
+|**2026-12-28**|**HiFiNVS: High-Fidelity Novel View Synthesis from Unposed Images**|Xin Zhang et.al.|[2612.44226](http://arxiv.org/abs/2612.44226)|<span class="null">—</span>|
+|**2026-12-27**|**GOLD: Gravity-Free, Orientation-Invariant LiDAR Place Recognition with Utonia-Distilled Features**|Simone Ferrari et.al.|[2612.43654](http://arxiv.org/abs/2612.43654)|**[link](https://github.com/rvp-group/gold)**|
 |**2026-12-25**|**SLALOM: Streaming Localization And Long-term Object Mapping from Video**|Tom Fischer et.al.|[2612.42257](http://arxiv.org/abs/2612.42257)|<span class="null">—</span>|
 |**2026-12-25**|**TerraWeld: Persistent 3D Worlds from Imperfect Generated Views**|Yuning Gong et.al.|[2612.42213](http://arxiv.org/abs/2612.42213)|<span class="null">—</span>|
 |**2026-12-25**|**Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction**|ShaoWei Huang et.al.|[2612.41763](http://arxiv.org/abs/2612.41763)|<span class="null">—</span>|

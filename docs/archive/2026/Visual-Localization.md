@@ -1,8 +1,12 @@
 ## Visual Localization (2026)
-> 280 papers, [archive 2026](./README.md)
+> 284 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**RegICL: In-Context Robot Learning with Region-Level Retrieval**|Ningwei Bai et.al.|[2612.46574](http://arxiv.org/abs/2612.46574)|<span class="null">—</span>|
+|**2026-12-28**|**MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval**|Yihang Zou et.al.|[2612.45107](http://arxiv.org/abs/2612.45107)|<span class="null">—</span>|
+|**2026-12-28**|**GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization**|Mengfan He et.al.|[2612.44997](http://arxiv.org/abs/2612.44997)|<span class="null">—</span>|
+|**2026-12-27**|**Rule-Faithful Schema Filling for Subject-Aware Distractor Localization**|Cao-Tri Nguyen et.al.|[2612.43666](http://arxiv.org/abs/2612.43666)|<span class="null">—</span>|
 |**2026-12-26**|**CARL: Learning Calibratable EEG Representations for Cross-Subject EEG-to-Image Retrieval**|Lukun Wu et.al.|[2612.42712](http://arxiv.org/abs/2612.42712)|<span class="null">—</span>|
 |**2026-12-25**|**SLALOM: Streaming Localization And Long-term Object Mapping from Video**|Tom Fischer et.al.|[2612.42257](http://arxiv.org/abs/2612.42257)|<span class="null">—</span>|
 |**2026-12-24**|**AGE: Aggregating Generations as Evidence for Composed Image Retrieval**|Yizheng Huang et.al.|[2612.41543](http://arxiv.org/abs/2612.41543)|<span class="null">—</span>|

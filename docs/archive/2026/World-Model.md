@@ -1,8 +1,18 @@
 ## World Model (2026)
-> 201 papers, [archive 2026](./README.md)
+> 211 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**MixWorld: Sim-and-Real Co-Training for Robotic World Models**|Lei Huang et.al.|[2612.47093](http://arxiv.org/abs/2612.47093)|<span class="null">—</span>|
+|**2026-12-29**|**Discovering Efficient Formulas from Code World Models**|Kai Ruan et.al.|[2612.47064](http://arxiv.org/abs/2612.47064)|<span class="null">—</span>|
+|**2026-12-29**|**CompWorld: Compositional Action Control for Video World Models**|Xuyuan Xiong et.al.|[2612.46951](http://arxiv.org/abs/2612.46951)|<span class="null">—</span>|
+|**2026-12-29**|**Neural Network Programming Across Architectures and Modalities**|Mohan Liu et.al.|[2612.46933](http://arxiv.org/abs/2612.46933)|**[link](https://github.com/3800656636/neural-network-programming)**|
+|**2026-12-29**|**When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models**|Pradeep Kr. Banerjee et.al.|[2612.46760](http://arxiv.org/abs/2612.46760)|<span class="null">—</span>|
+|**2026-12-29**|**Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling**|Jiayuan Zhang et.al.|[2612.46670](http://arxiv.org/abs/2612.46670)|**[link](https://github.com/theignorantt/WebGNN)**|
+|**2026-12-29**|**VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds**|Zhengyuan Lin et.al.|[2612.46643](http://arxiv.org/abs/2612.46643)|<span class="null">—</span>|
+|**2026-12-29**|**OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving**|Bohan Li et.al.|[2612.46525](http://arxiv.org/abs/2612.46525)|<span class="null">—</span>|
+|**2026-12-29**|**A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results**|Jee Eun Kim et.al.|[2612.46500](http://arxiv.org/abs/2612.46500)|<span class="null">—</span>|
+|**2026-12-29**|**BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications**|Dahui Gao et.al.|[2612.46224](http://arxiv.org/abs/2612.46224)|<span class="null">—</span>|
 |**2026-12-27**|**Ananke-WorldModel via Contractive 4D Lorentz Dynamics**|Zhongping Ji et.al.|[2612.43483](http://arxiv.org/abs/2612.43483)|<span class="null">—</span>|
 |**2026-12-27**|**DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling**|Yibiao Hu et.al.|[2612.43260](http://arxiv.org/abs/2612.43260)|<span class="null">—</span>|
 |**2026-12-26**|**PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling**|Yijie Xu et.al.|[2612.42818](http://arxiv.org/abs/2612.42818)|<span class="null">—</span>|
