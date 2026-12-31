@@ -1,8 +1,9 @@
 ## Micro-Doppler (2026)
-> 12 papers, [archive 2026](./README.md)
+> 13 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Mechanism-Driven Input-Side Preprocessing for Cross-View Radar Gait Recognition: A Fifteen-Line Ablation and Reproducibility Study**|Jiongliang Li et.al.|[2612.47538](http://arxiv.org/abs/2612.47538)|<span class="null">—</span>|
 |**2026-12-27**|**Use, Fuse, but Reduce: Low-Parametric Range-Doppler and Range-Angle Feature Fusion for mmWave Hand Gesture Recognition**|Gaurav Jaswal et.al.|[2612.43256](http://arxiv.org/abs/2612.43256)|<span class="null">—</span>|
 |**2026-12-23**|**ReDO: Radar Ego-Velocity Estimation by Learning and Refining Doppler Evidence**|Tingwei Chen et.al.|[2612.39250](http://arxiv.org/abs/2612.39250)|<span class="null">—</span>|
 |**2026-12-17**|**Repeater Jamming Discrimination in the Instantaneous Correlation Domain via Relative Doppler Spectrum**|Xinan Zheng et.al.|[2612.27826](http://arxiv.org/abs/2612.27826)|<span class="null">—</span>|

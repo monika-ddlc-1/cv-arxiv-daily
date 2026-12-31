@@ -1,8 +1,12 @@
 ## 3D Reconstruction (2026)
-> 140 papers, [archive 2026](./README.md)
+> 144 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**VGGSaT: Learning Pose and Geometry in Orbit**|Yongzhao Sun et.al.|[2612.48477](http://arxiv.org/abs/2612.48477)|<span class="null">—</span>|
+|**2026-12-30**|**SpatialStream: Internal Structure-Guided Adaptive Spatial Injection for Vision-Language Models**|Wanying Wang et.al.|[2612.47836](http://arxiv.org/abs/2612.47836)|<span class="null">—</span>|
+|**2026-12-30**|**Raster-Free View Synthesis with Point-Anchored Geometric Embeddings**|Daeyeon Kim et.al.|[2612.47825](http://arxiv.org/abs/2612.47825)|<span class="null">—</span>|
+|**2026-12-30**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553](http://arxiv.org/abs/2612.47553)|**[link](https://github.com/KunalChavan245/3D-scene-reconstruction-from-few-images)**|
 |**2026-12-29**|**The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models**|Sammam Mahdi et.al.|[2612.46169](http://arxiv.org/abs/2612.46169)|<span class="null">—</span>|
 |**2026-12-29**|**Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction**|Yi Huang et.al.|[2612.46116](http://arxiv.org/abs/2612.46116)|<span class="null">—</span>|
 |**2026-12-29**|**VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering**|Zhijie Zheng et.al.|[2612.45778](http://arxiv.org/abs/2612.45778)|<span class="null">—</span>|

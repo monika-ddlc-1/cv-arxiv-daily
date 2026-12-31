@@ -1,8 +1,9 @@
 ## Target Existence Probability (2026)
-> 10 papers, [archive 2026](./README.md)
+> 11 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Idempotent Lattice-Gas Factorization of the Ising Partition Function: Rigorous Two-Sided Bounds, Contour Top- $K$ Transfer, and Cluster Renormalization in External Fields**|Vitalii Semin et.al.|[2612.47563](http://arxiv.org/abs/2612.47563)|<span class="null">—</span>|
 |**2026-12-06**|**Parallelizable Multi-View Generalized Labeled Multi-Bernoulli Filter**|Do Hai Son et.al.|[2612.09617](http://arxiv.org/abs/2612.09617)|<span class="null">—</span>|
 |**2026-11-02**|**Joint Data Association and Tracking for Surveillance Radar Using Gaussian Processes**|Anders Malthe Westerkam et.al.|[2611.03314](http://arxiv.org/abs/2611.03314)|<span class="null">—</span>|
 |**2026-10-02**|**Multi-Target Tracking of Cooperating Swarms by an Ensemble Gaussian Mixture Filter**|Zain Jabbar et.al.|[2610.04127](http://arxiv.org/abs/2610.04127)|<span class="null">—</span>|
